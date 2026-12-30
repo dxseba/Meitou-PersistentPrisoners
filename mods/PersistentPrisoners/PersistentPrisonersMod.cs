@@ -20,6 +20,7 @@ public sealed class PersistentPrisonersMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var group = context.AddSettings(Settings);
         context.AddSystem("prisoners", _ => Running = new PrisonerSystem(Settings, context.Population, context.Data, context.Log), SystemAnchor.End);
         Window = new PrisonerWindow(group, OriginalTexts.Load(context), context.Log);

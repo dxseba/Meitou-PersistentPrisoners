@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "original's languages.ini not found: English texts and own column widths"
+msgstr "оригинал languages.ini Не найдено: английские тексты и собственные ширины колонок"
+
+msgid "Prisoner overview"
+msgstr "Обзор заключенных"
+
+msgid "Keep caged prisoners"
+msgstr "Сохранять заключённых в клетках"
+
+msgid "A prisoner in one of your cages is never despawned when you leave the area."
+msgstr "Заключенный в одной из ваших клеток никогда не оскверняется, когда вы покидаете этот район."
+
+msgid "Allow starvation"
+msgstr "Разрешить голодание"
+
+msgid "AllowStarvation. Off: NPCs are fed gradually towards Minimum Nu. Low values may be fatal. Player squad hunger stays native."
+msgstr "Разрешите голодать. Выключено: NPC подаются постепенно в сторону минимального нуля. Низкие значения могут быть фатальными. Голод в команде игроков остается родным."
+
+msgid "Minimum Nu"
+msgstr "Минимум ноль"
+
+msgid "MinimumNu (1 - 300): with starvation off, the game feeds caged NPCs towards this."
+msgstr "МинимумНу (1 - 300): с голодом игра кормит NPC в клетке."
+
+msgid "Diagnostic logging"
+msgstr "Диагностическая рубка"
+
+msgid "Diagnostics: write the occupants found and the protection added or removed to the mod log."
+msgstr "Диагностика: записывайте найденных пассажиров и защиту, добавленную или удаленную в журнал модов."
+
+msgid "Dying / Starving"
+msgstr "Умирающий / Голодающий"
+
+msgid "Unconscious / Starving"
+msgstr "Бессознательное / Голод"
+
+msgid "Player squad"
+msgstr "Игровой отряд"
+
+msgid "Player / Unloaded"
+msgstr "Игрок / Unloaded"
+
+msgid "Unknown location"
+msgstr "Неизвестное местоположение"
+
+msgid "Occupant detected: "
+msgstr "Задержанный обнаружен: "
+
+msgid "Caged corpse protected: "
+msgstr "Закрытый труп защищен: "
+
+msgid "Captive protection added: "
+msgstr "Защита пленных добавила: "
+
+msgid "Captive protection removed: "
+msgstr "Защита пленных снята: "
+
+msgid "Minimum Nu must be a whole number from 1 to 300."
+msgstr "Минимальное число ну должно быть целым числом от 1 до 300."
+
+msgid "Saved. Settings are now active."
+msgstr "Спасён. Настройки сейчас активны."
+
+msgid "Choose a shortcut first."
+msgstr "Сначала выберите короткий путь."
+
+msgid "Invalid keyboard shortcut."
+msgstr "Недопустимое сочетание клавиш."
+
+msgid "Allow starvation: ON"
+msgstr "Разрешить голодание: ON"
+
+msgid "Allow starvation: OFF"
+msgstr "Разрешить голодание: выключено"
+
+msgid "Minimum Nu:"
+msgstr "Минимум ну:"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Press a shortcut (Esc: cancel)"
+msgstr "Нажмите ярлык (Esc: отменить)"
+
+msgid "Unloaded: values from the last observation. Release ends protection."
+msgstr "Незагруженные: значения из последнего наблюдения. Освобождение прекращает защиту."
+
+msgid "Starvation OFF: NPCs are fed gradually towards Minimum Nu. Low values may be fatal."
+msgstr "Голодание: NPC подаются постепенно в сторону минимального нуля. Низкие значения могут быть фатальными."
+
+msgid "Gathering prisoners ..."
+msgstr "Собирая пленных..."
+
+msgid "Close"
+msgstr "Закрыть"
